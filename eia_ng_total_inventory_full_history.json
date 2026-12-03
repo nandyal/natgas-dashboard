@@ -2,12 +2,12 @@
   "source": "EIA API v2",
   "series_id": "NG.NW2_EPG0_SWO_R48_BCF.W",
   "series_code": "NW2_EPG0_SWO_R48_BCF",
-  "retrieved_at": "2026-11-11T14:50:03",
+  "retrieved_at": "2026-12-03T11:43:33",
   "years_requested": 10,
   "full_history": true,
   "start_period": "1993-12-31",
-  "end_period": "2026-10-30",
-  "row_count": 1714,
+  "end_period": "2026-11-20",
+  "row_count": 1717,
   "units": "BCF",
   "data": [
     {
@@ -17280,6 +17280,45 @@
       "series": "NW2_EPG0_SWO_R48_BCF",
       "series-description": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
       "value": 3801,
+      "units": "BCF"
+    },
+    {
+      "period": "2026-11-06",
+      "duoarea": "R48",
+      "area-name": "NA",
+      "product": "EPG0",
+      "product-name": "Natural Gas",
+      "process": "SWO",
+      "process-name": "Underground Storage - Working Gas",
+      "series": "NW2_EPG0_SWO_R48_BCF",
+      "series-description": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
+      "value": 3862,
+      "units": "BCF"
+    },
+    {
+      "period": "2026-11-13",
+      "duoarea": "R48",
+      "area-name": "NA",
+      "product": "EPG0",
+      "product-name": "Natural Gas",
+      "process": "SWO",
+      "process-name": "Underground Storage - Working Gas",
+      "series": "NW2_EPG0_SWO_R48_BCF",
+      "series-description": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
+      "value": 3882,
+      "units": "BCF"
+    },
+    {
+      "period": "2026-11-20",
+      "duoarea": "R48",
+      "area-name": "NA",
+      "product": "EPG0",
+      "product-name": "Natural Gas",
+      "process": "SWO",
+      "process-name": "Underground Storage - Working Gas",
+      "series": "NW2_EPG0_SWO_R48_BCF",
+      "series-description": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
+      "value": 3858,
       "units": "BCF"
     }
   ]
